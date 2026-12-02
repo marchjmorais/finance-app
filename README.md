@@ -206,6 +206,3 @@ custo,realizado,2,2026,12500,Custos fixos fevereiro
 
 MIT — livre para uso e modificação.
 
----
-
-Desenvolvido com ❤️ usando React Native + Expo.
