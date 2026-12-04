@@ -1,10 +1,10 @@
-# 💰 Finance App — Controle de Finanças Empresariais
+#  Finance App — Controle de Finanças Empresariais
 
 App mobile simples e funcional para gestão financeira empresarial com comparação **Orçado vs Realizado**, importação de planilhas/PDF, análise consolidada por trimestre, projeção preditiva e alertas de tendência.
 
 ---
 
-## ✅ Funcionalidades
+## Funcionalidades
 
 | Funcionalidade | Descrição |
 |---|---|
@@ -18,7 +18,7 @@ App mobile simples e funcional para gestão financeira empresarial com comparaç
 
 ---
 
-## 📱 Telas do App
+##  Telas do App
 
 1. **Dashboard** — Visão geral com cartões de receita, custo, lucro e margem, gráfico por trimestre e atalhos rápidos.
 2. **Orçado vs Realizado** — Formulário para lançar novos registros (categoria, tipo, mês, ano, valor, descrição).
@@ -29,7 +29,7 @@ App mobile simples e funcional para gestão financeira empresarial com comparaç
 
 ---
 
-## 🛠️ Tecnologias
+##  Tecnologias
 
 - [React Native](https://reactnative.dev/) com [Expo](https://expo.dev/) (SDK 49)
 - [React Navigation](https://reactnavigation.org/) para navegação entre telas
@@ -107,7 +107,7 @@ npx expo start
 
 ---
 
-## 📋 Como operar o app
+##  Como operar o app
 
 ### 1. Lançar um registro (Orçado vs Realizado)
 
@@ -123,7 +123,7 @@ npx expo start
 
 ### 2. Importar planilha (CSV)
 
-- Toque em **📄 Importar Planilha / PDF**.
+- Toque em ** Importar Planilha / PDF**.
 - Selecione um arquivo `.csv` com colunas:
   ```
   categoria,tipo,mês,ano,valor,descrição
@@ -134,18 +134,18 @@ npx expo start
 
 ### 3. Visão Trimestral
 
-- Toque em **📊 Visão Trimestral Detalhada**.
+- Toque em ** Visão Trimestral Detalhada**.
 - Veja os cartões de Receita, Custo, Lucro e Margem para cada trimestre (Q1 a Q4), com a variação percentual entre realizado e orçado.
 
 ### 4. Visão Anual Acumulada
 
-- Toque em **📈 Visão Anual Acumulada**.
+- Toque em **Visão Anual Acumulada**.
 - Use os botões **Acumulada** ou **Por Trimestre** para alternar a visualização do ano corrente.
 - Acompanhe a evolução mensal da receita realizado no gráfico de linha.
 
 ### 5. Alertas de Tendência
 
-- Toque em **⚠️ Alertas de Tendência**.
+- Toque em ** Alertas de Tendência**.
 - O app exibe alertas automáticos como:
   - Receita abaixo de 15% do orçado em um trimestre.
   - Custo acima de 15% do orçado.
@@ -154,7 +154,7 @@ npx expo start
 
 ---
 
-## 📁 Estrutura do projeto
+##  Estrutura do projeto
 
 ```
 finance-app/
@@ -184,7 +184,7 @@ finance-app/
 
 ---
 
-## 🧪 Dados de exemplo (CSV para teste)
+##  Dados de exemplo (CSV para teste)
 
 Salve como `exemplo.csv` e importe no app:
 
@@ -200,9 +200,7 @@ custo,orçado,2,2026,13000,Custos fixos fevereiro
 custo,realizado,2,2026,12500,Custos fixos fevereiro
 ```
 
----
 
-## 📄 Licença
 
-MIT — livre para uso e modificação.
+
 
